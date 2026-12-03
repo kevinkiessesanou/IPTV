@@ -1,42 +1,84 @@
-# Formation programmation web – textes Meta (Andromeda)
+# Formation programmation web – publicité Meta (Andromeda)
 
-**Fichiers :**
-- `NTIC_Formation_Web_9x16.mp4` : Reels, Stories, statut WhatsApp.
-- `NTIC_Formation_Web_4x5.mp4` : fil d'actualité.
+## 1. Structure de la campagne
+- **Objectif :** Interactions, puis Messages → WhatsApp. Budget de campagne Advantage+.
+- **Un seul ensemble de publicités :**
+  - zone : Banfora + 25 km ;
+  - âge : 16 à 40 ans, sans centres d'intérêt (audience Advantage+) ;
+  - placements Advantage+.
+- **Deux publicités = deux concepts différents.** Andromeda récompense la diversité des créations, pas les petites variantes.
+  - **Pub A, « Visage » :** `NTIC_Formation_Web_Montage_9x16` (Reels, Stories) + `_Montage_4x5` (fil d'actualité). Elle mise sur la confiance : le formateur parle.
+  - **Pub B, « Motion design » :** `NTIC_Formation_Web_MotionDesign_9x16` + `_MotionDesign_4x5`. Elle mise sur l'arrêt du défilement et sur la clarté du programme.
+- **Dans chaque publicité :** activez les **5 textes principaux** ci-dessous et les **3 titres**. Meta testera les combinaisons.
+- **Améliorations créatives de Meta :** gardez les retouches visuelles, **désactivez la réécriture du texte par IA** (dates et prix exacts).
+- **Calendrier :** à lancer **maintenant**, jusqu'au 9 janvier (début du groupe week-end).
+  - Ne touchez à rien pendant les 7 premiers jours.
+  - Ensuite, coupez la pub qui a le coût par conversation le plus élevé.
 
-Mettez les deux fichiers dans **une seule publicité** (placements Advantage+).
+## 2. Textes principaux (5 angles différents)
 
-**Objectif :** Interactions, puis Messages → WhatsApp.
-**Ciblage :** Banfora + 40 km, 16–45 ans, sans centres d'intérêt (Advantage+).
-**Diffusion :** à lancer **tout de suite**, car le premier groupe démarre le 14 décembre.
-
-## Texte principal 1 (direct)
+**T1 · Accroche « code »**
 > Tu vois ce code ? Bientôt, tu sauras le lire, le modifier et le mettre en ligne. 💻
 >
-> La formation en programmation web de NTIC Solution est de retour à Banfora :
-> 1️⃣ Penser un site : l'idée, les rubriques, les couleurs
-> 2️⃣ Comprendre le code ligne par ligne : HTML, CSS, JavaScript
-> 3️⃣ Mettre ton site en ligne, avec ton propre nom de domaine **offert**
+> La formation en programmation web de NTIC Solution est de retour à Banfora.
+> ✅ HTML, CSS, JavaScript, ligne par ligne
+> ✅ Ton propre site en ligne, nom de domaine offert
+> ✅ Attestation à la fin
 >
-> 🕕 Groupe du soir : dès le lundi 14 décembre, de 18 h à 20 h
-> 📅 Groupe week-end : dès le samedi 9 janvier
+> Inscription : 10 000 FCFA. Places limitées.
+> 👉 Écris-nous sur WhatsApp pour réserver ta place.
+
+**T2 · Méthode**
+> Une vraie méthode, en 3 étapes :
+> 1️⃣ Penser ton site : l'idée, les rubriques, les couleurs
+> 2️⃣ Comprendre le code : HTML, CSS, JavaScript
+> 3️⃣ Le mettre en ligne avec ton propre nom de domaine (offert)
+>
 > 📍 Salle informatique de l'École Centre B, Banfora
-> 🎓 Attestation à la fin · Inscription : 10 000 FCFA
+> 🎓 Attestation · 10 000 FCFA
+> 👉 Écris-nous sur WhatsApp.
+
+**T3 · Horaires (pour lever l'objection « je n'ai pas le temps »)**
+> Tu travailles ou tu vas en cours ? Il y a un groupe pour toi :
+> 🌙 Le soir : dès le lundi 14 décembre, de 18 h à 20 h
+> 📅 Le week-end : dès le samedi 9 janvier
 >
-> Places limitées. 👉 Écris-nous sur WhatsApp pour t'inscrire.
+> Formation en programmation web à Banfora, avec attestation. Inscription 10 000 FCFA.
+> 👉 Dis-nous ton groupe sur WhatsApp.
 
-## Texte principal 2 (court)
-> Apprends à créer et mettre en ligne ton propre site web, avec HTML, CSS et JavaScript. 🚀
-> Inscription 10 000 FCFA · attestation · nom de domaine offert.
-> Groupes du soir ou du week-end, à Banfora. Places limitées.
+**T4 · Débouchés**
+> Après la formation, tu sauras refaire n'importe quel site : pour tes projets, pour tes clients ou pour une entreprise. 🚀
+> HTML · CSS · JavaScript · mise en ligne · nom de domaine offert.
+> 📍 Banfora · 10 000 FCFA · places limitées.
 
-## Texte principal 3 (débouchés)
-> Refaire n'importe quel site, pour tes projets, tes clients ou une entreprise : c'est ce que tu sauras faire après notre formation en programmation web. 💼
-> 📍 École Centre B, Banfora · dès le 14 décembre · 10 000 FCFA.
+**T5 · Court (pour les Stories et Reels)**
+> Formation programmation web à Banfora 💻
+> 10 000 FCFA · attestation · nom de domaine offert.
+> Places limitées. 👉 Écris-nous sur WhatsApp.
 
-**Titre :** Formation web à Banfora · **Description :** Inscription 10 000 FCFA · **Bouton :** Envoyer un message WhatsApp
+## 3. Titres (3)
+1. Formation web à Banfora
+2. Ton site en ligne, nom de domaine offert
+3. Inscription : 10 000 FCFA
 
-**Message d'accueil WhatsApp :** « Bonjour 👋 Merci pour ton intérêt pour la formation en programmation web de NTIC Solution ! Tu préfères le groupe du soir (dès le lundi 14 décembre, 18 h–20 h) ou le groupe week-end (dès le samedi 9 janvier) ? »
+**Description :** Groupes du soir ou du week-end · **Bouton :** Envoyer un message WhatsApp
 
-**Publication normale :** ajoutez à la fin du texte 1 une question pour lancer les commentaires : « Tu choisis quel groupe : SOIR ou WEEK-END ? 👇 ».
-Hashtags : #Banfora #BurkinaFaso #FormationWeb #HTML #CSS #JavaScript #NTICSolution
+## 4. Message d'accueil WhatsApp (avec questions fréquentes)
+> Bonjour 👋 Merci pour ton intérêt pour la formation en programmation web de NTIC Solution !
+> Quel groupe te convient ?
+> 1️⃣ Soir : dès le lundi 14 décembre, 18 h – 20 h
+> 2️⃣ Week-end : dès le samedi 9 janvier
+
+Questions rapides à configurer : « Prix ? », « Lieu ? », « Attestation ? ».
+
+## 5. Règles respectées (politiques Meta)
+- Aucune promesse d'emploi ni de revenu.
+- Aucun chiffre inventé.
+- Dates, prix et lieu identiques dans la vidéo et dans le texte.
+- Le tutoiement est cohérent avec la vidéo.
+- Pas de « Toi qui es au chômage… » : Meta refuse les textes qui ciblent une situation personnelle.
+
+## 6. Publication normale (non sponsorisée)
+- Ajoutez au texte T1 : « Tu choisis quel groupe : SOIR ou WEEK-END ? 👇 ».
+- Répondez à chaque commentaire en moins d'une heure.
+- Hashtags : #Banfora #BurkinaFaso #FormationWeb #HTML #CSS #JavaScript #NTICSolution
