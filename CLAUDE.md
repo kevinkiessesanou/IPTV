@@ -8,14 +8,7 @@
 - Contact : WhatsApp +226 69 69 69 24 (seul canal d'appel à l'action), mot-clé « SITE ».
 - Ne jamais inventer de chiffres, avis ou résultats (règles Meta).
 
-## Style de montage imposé (référence : cartes « Si tu tapes /MOT. »)
-Cartes de titre intercalées entre les séquences :
-- Fond blanc cassé clair (≈ #F7F7F4), très épuré, beaucoup d'espace vide.
-- Petite ligne d'accroche en **serif italique** gris foncé au-dessus (« Si tu tapes », « Et si tu tapes »).
-- Mot-clé en dessous : **sans-serif condensée extra-grasse, MAJUSCULES, noir**, précédé d'une **barre oblique « / » orange** et terminé par un **point « . » orange**.
-- Courtes (≈ 1 s), avec un effet sonore (clic/frappe clavier) et une apparition rapide.
-
-Techniques à appliquer systématiquement (les mots-clés des cartes) :
+## Techniques de montage à appliquer systématiquement
 1. **/DEAD-SPACE** : couper tous les silences et temps morts, rythme serré, un changement visuel toutes les 1 à 3 s.
 2. **/CAPTIONS** : sous-titres incrustés mot à mot, mots-clés en orange (sauf si version « sans sous-titres » demandée).
 3. **/ANIMATIONS** : texte cinétique, entrées/sorties animées, chaque animation accompagnée de son effet sonore.
