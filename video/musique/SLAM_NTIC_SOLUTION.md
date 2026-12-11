@@ -1,7 +1,7 @@
-# « Il était une fois… l'Univers du Digital » – slam NTIC Solution
+# « Il était une fois… l'Univers du Digital » – slam NTIC Solution (v2)
 
 **Style :** slam (spoken word) en français, voix grave et posée, qui raconte.
-**Accompagnement :** balafon doux, kora, piano léger, battement lent (80 BPM), montée progressive jusqu'au final.
+**Accompagnement :** balafon doux, kora, piano léger, battement lent (80 BPM), montée progressive vers une fin cinématique.
 
 ---
 
@@ -10,6 +10,7 @@
 Ceci n'est pas une pub.
 C'est une histoire.
 L'histoire d'une idée née à Banfora…
+et qui ne connaît pas de frontières.
 
 [Verse 1: slam, calm]
 Au début, il n'y avait rien.
@@ -18,7 +19,7 @@ Des commerçants qui criaient leurs prix au marché,
 Pendant que le monde entier, lui, se mettait à cliquer.
 Alors on s'est posé une question simple :
 Pourquoi le digital, ce serait toujours ailleurs ?
-Pourquoi Banfora attendrait son tour,
+Pourquoi l'Afrique attendrait son tour,
 Quand on a ici des têtes, des mains, et du cœur ?
 
 [Verse 2: slam, building]
@@ -27,61 +28,75 @@ Un « N » orange au milieu,
 Et deux ondes qui partent… comme une voix qui porte loin.
 Secteur 15, Quartier Tatana :
 C'est là que la lumière s'est allumée.
-On l'a appelée NTIC Solution.
+On l'a appelée N-Tic Solution.
 Et on lui a donné une promesse :
 Tout le digital… une seule équipe.
 
-[Verse 3: slam, more rhythm]
-Puis il a fallu prouver.
-Pas avec des mots, avec du code.
-Un menu qui s'ouvre d'un simple QR,
-Pour que le maquis parle à son époque.
-Une boutique en ligne pour la Maison des Bonnes Choses,
-Manager School pour que l'école respire,
-Gestion+ pour que chaque franc ait sa place,
-EVI TV, CCGT TV Media : des voix qui passent les frontières,
-La Coupe du Ronier qui s'affiche fièrement…
-Et un jour, on a osé plus grand.
-On a créé notre propre messagerie.
-Elle s'appelle Kibaa.
-Faite ici. Disponible partout.
-Sur le Play Store, comme les grands.
+[Verse 3: slam, deeper, tech pulse]
+Puis il a fallu aller plus loin que les apparences.
+Parce qu'un vrai produit, ce n'est pas qu'une belle page :
+C'est ce qui vit derrière l'écran.
+Des serveurs qui ne dorment jamais,
+Des bases de données qui se souviennent de tout,
+Du Python qui calcule, du PHP qui répond,
+Du SQL qui range le monde ligne par ligne,
+Des frameworks, du cloud, de la donnée en temps réel…
+Full stack.
+Du premier pixel jusqu'au dernier serveur.
 
-[Verse 4: slam, intimate]
+[Verse 4: slam, proud, rhythm rising]
+Et un jour, on a osé ce que beaucoup croyaient réservé aux géants.
+Une messagerie.
+La nôtre.
+Elle s'appelle Ki-ba.
+Des messages qui traversent la planète en une seconde,
+Des appels, des voix qui se retrouvent,
+Chiffrées, protégées, en temps réel.
+Pensée ici. Disponible partout.
+Sur le Play Store, à côté des grands.
+
+[Verse 5: slam, confident]
+Nous construisons des plateformes,
+Et nos plateformes parlent aux autres :
+Nous créons leurs API.
+Nous branchons le paiement mobile, la carte bancaire,
+Pour que l'argent circule aussi vite que l'information.
+Nous faisons travailler l'intelligence artificielle,
+Nous gardons les systèmes comme on garde une maison :
+Audit, chiffrement, supervision,
+Personne n'entre sans y être invité.
+Gestion, école, commerce, média, événement :
+Nos solutions tournent déjà, chaque jour,
+Et elles ne demandent pas de visa.
+
+[Verse 6: slam, intimate]
 Mais on n'a jamais oublié comment on travaille :
 D'abord, on t'écoute.
-Ensuite, on écrit ensemble ce que tu veux.
+On écrit ensemble ton cahier des charges.
 On te montre la maquette avant de construire.
+Toute l'équipe, mobilisée.
 Et tu paies en trois fois,
 Parce que la confiance, ça ne se vend pas :
 Ça se mérite.
 
-[Verse 5: slam, rising, with drums]
-Aujourd'hui, on construit des sites et des applications,
-On fait parler l'intelligence artificielle,
-On garde les serveurs comme on garde une maison,
-On fait vivre les marques sur les réseaux,
-On dessine des identités qui restent en tête,
-Et on transmet.
-Parce qu'un pays avance quand ses jeunes savent coder.
-HTML, CSS, JavaScript…
-Ce ne sont pas des mots étrangers,
-Ce sont les nouveaux outils de notre liberté.
-
 [Climax: slam, full music]
-Alors au restaurant, à la boutique, à l'école,
-À la clinique, à l'hôtel, au média, à l'ONG,
-À toi qui as une idée et qui n'ose pas encore…
+Alors à toi, l'entrepreneur de Banfora ou de Dakar,
+De Ouagadougou, d'Abidjan, de Paris ou d'ailleurs,
+À toi, le partenaire qui cherche une équipe à la hauteur,
+À toi qui as une idée trop grande pour ton pays…
 On te le dit :
-Ton histoire mérite d'être en ligne.
-Et le futur ne se télécharge pas…
-Il se construit.
+Ici, on ne fait pas que des sites.
+On bâtit des systèmes.
+Le futur ne se télécharge pas…
+Il se code.
 Ici.
-À Banfora.
+Pour le monde.
 
 [Outro: spoken, music fading, balafon alone]
-NTIC Solution.
+N-Tic Solution.
 L'Univers du Digital.
+Né à Banfora.
+Pensé pour le monde.
 Et notre histoire…
 ne fait que commencer.
 
@@ -90,8 +105,7 @@ ne fait que commencer.
 ---
 
 ## Réglages Suno Premium
-- **Style :** `French slam poetry, spoken word, deep warm male voice, storytelling, soft balafon and kora, gentle piano, slow cinematic beat 80 BPM, gradual build-up, emotional, inspiring, West African, final orchestral lift`
+- **Style :** `French slam poetry, spoken word, deep warm male voice, storytelling, soft balafon and kora, gentle piano, subtle electronic pulse, slow cinematic beat 80 BPM, gradual build-up, epic orchestral finale, inspiring, West African meets high-tech`
 - **Exclude styles :** `singing, rap flow, autotune, trap, rock`
 - **Weirdness :** 25–35 % · **Style influence :** 75–85 %
-- **Voix trop chantée ?** Ajoutez `no singing, spoken only` au style.
-- **Usage :** la version complète (2 min 30 environ) pour la page Facebook, le site et les événements ; un extrait (le refrain du climax) pour les pubs.
+- Si la voix chante au lieu de dire le texte : ajoutez `no singing, spoken only` au style.
