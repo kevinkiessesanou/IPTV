@@ -107,3 +107,13 @@ NTIC Solution… l'Univers du Digital. I ni ce !
 - Pour vos publicités, générez à part le **jingle** (moins de 30 s) avec le même style.
 - Vérifiez les droits d'usage commercial de l'outil utilisé. Sur Suno, il faut un abonnement payant pour utiliser la musique dans des publicités.
 - Pour les noms (NTIC, Kibaa, MBC), écrivez-les comme ils se prononcent si l'IA les déforme : « N-Tic », « Ki-ba », « M-B-C ».
+
+---
+
+## Réglages Suno Premium (mode Custom)
+- **Style :** `afrobeat, afro-rap, West African, balafon lead, djembe and talking drum, deep 808 bass, bright synth pads, male French rapper confident flow, catchy sung chorus, crowd gang vocals, uplifting, festive, commercial, 100 BPM, polished mix`
+- **Exclude styles :** `trap metal, rock, sad, lo-fi, autotune heavy`
+- **Weirdness :** 35–45 % · **Style influence :** 70–80 %
+- **Voix :** masculine. Créez une **Persona** avec la meilleure version, pour garder la même voix sur le jingle et les futures chansons.
+- **Version courte :** relancez avec les paroles du jingle et ajoutez `short jingle, 25 seconds` au style.
+- **Stems / Instrumental :** téléchargez la version instrumentale pour les vidéos où vous parlez.
