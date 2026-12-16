@@ -1,0 +1,6 @@
+{
+  "name": "ntic-solution-video",
+  "private": true,
+  "description": "Animation de présentation NTIC Solution (GSAP + rendu image par image)",
+  "dependencies": { "gsap": "^3.12.5" }
+}
