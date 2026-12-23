@@ -1,0 +1,1 @@
+Compléter js/ avec city.json, map.png et r.mjs de ../localisation/source_v2/js, le logo (../logo_ntic.jpg renommé logo.jpg), three.js 0.170 et les polices Inter Display.
