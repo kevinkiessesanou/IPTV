@@ -5,6 +5,8 @@
 - **Reels, Stories, Statut WhatsApp, TikTok** : `NTIC_Joyeux_Noel_9x16.mp4`
 - **YouTube, site web, écran** : `NTIC_Joyeux_Noel_16x9.mp4`
 
+Image de couverture : `COUVERTURE_Joyeux_Noel_…jpg`, au même format que la vidéo.
+
 Durée : 20 s. À publier le 24 décembre en fin d'après-midi, puis en Statut et Story le 25 au matin.
 
 ## Texte à coller sur la page
