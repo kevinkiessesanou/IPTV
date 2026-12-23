@@ -1,6 +1,6 @@
 # Publication – Où trouver NTIC Solution (vidéo 3D)
 
-Vidéo à publier : `NTIC_Localisation_3D_V2_9x16.mp4` (Reels, Stories, Statut) ou `NTIC_Localisation_3D_V2_16x9.mp4` (YouTube, site web, fil). Durée : 43 s.
+Vidéo à publier : `NTIC_Localisation_3D_V3_9x16.mp4` (Reels, Stories, Statut) ou `NTIC_Localisation_3D_V3_16x9.mp4` (YouTube, site web, fil). Durée : 43 s.
 
 ## Texte Facebook / Instagram
 📍 Où nous trouver à Banfora ?
