@@ -1,5 +1,7 @@
 # Publication – Où trouver NTIC Solution (vidéo 3D)
 
+Vidéo à publier : `NTIC_Localisation_3D_V2_9x16.mp4` (Reels, Stories, Statut) ou `NTIC_Localisation_3D_V2_16x9.mp4` (YouTube, site web, fil). Durée : 43 s.
+
 ## Texte Facebook / Instagram
 📍 Où nous trouver à Banfora ?
 
@@ -11,6 +13,8 @@ Depuis l'Hôtel Cascades Palace, sur la N2 :
 
 NTIC Solution – L'Univers du Digital
 Secteur 15, Quartier Tatana, Banfora
+
+(Vidéo : reconstitution 3D du quartier.)
 
 Un site web, une application, un logiciel pour votre activité ? Passez nous voir, ou écrivez « SITE » sur WhatsApp : +226 69 69 69 24
 
