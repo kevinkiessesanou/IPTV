@@ -82,7 +82,7 @@ Banfora se connecte, on avance, pas en arrière !
 
 ## [Outro] (parlé)
 Pour ton projet, écris « SITE » sur WhatsApp :
-**+226 69 69 69 24**.
+**+226 05 58 58 68**.
 NTIC Solution… l'Univers du Digital. I ni ce !
 
 ---

@@ -16,7 +16,7 @@ Merci à celles et ceux qui nous suivent et nous font confiance. Que cette fête
 
 NTIC Solution – L'Univers du Digital
 📍 Secteur 15, Quartier Tatana, Banfora
-💬 WhatsApp : +226 69 69 69 24 (écrivez « SITE »)
+💬 WhatsApp : +226 05 58 58 68 (écrivez « SITE »)
 
 👉 À qui souhaitez-vous un joyeux Noël ? Identifiez la personne en commentaire.
 

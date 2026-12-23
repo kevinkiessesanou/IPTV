@@ -16,14 +16,14 @@ Secteur 15, Quartier Tatana, Banfora
 
 (Vidéo : reconstitution 3D du quartier.)
 
-Un site web, une application, un logiciel pour votre activité ? Passez nous voir, ou écrivez « SITE » sur WhatsApp : +226 69 69 69 24
+Un site web, une application, un logiciel pour votre activité ? Passez nous voir, ou écrivez « SITE » sur WhatsApp : +226 05 58 58 68
 
 ## Textes publicitaires (Andromeda : angles différents)
 - **T1 – Proximité** : Votre agence digitale est à Banfora, au Quartier Tatana. Venez nous parler de votre projet. Écrivez « SITE » sur WhatsApp.
 - **T2 – Trajet** : Depuis l'Hôtel Cascades Palace, deux virages à gauche et vous êtes chez NTIC Solution. Suivez le trajet en 3D.
 - **T3 – Confiance** : Avant de confier un projet digital, on aime savoir où trouver l'équipe. Voici exactement où nous sommes.
 - **T4 – Commerçants** : Vous avez un commerce à Banfora ? Passez au bureau, on regarde ensemble ce qu'un site peut faire pour vous.
-- **T5 – À distance** : Pas à Banfora ? Tout peut commencer sur WhatsApp. Écrivez « SITE » au +226 69 69 69 24.
+- **T5 – À distance** : Pas à Banfora ? Tout peut commencer sur WhatsApp. Écrivez « SITE » au +226 05 58 58 68.
 
 **Titres** : Où trouver NTIC Solution ? · Votre agence digitale à Banfora · Venez nous voir à Tatana
 

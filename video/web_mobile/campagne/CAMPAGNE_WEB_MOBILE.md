@@ -82,7 +82,7 @@
 > Site vitrine à partir de 50 000 FCFA, payable en 3 fois.
 >
 > 📍 Secteur 15, Quartier Tatana, Banfora
-> 👉 Écrivez « SITE » sur WhatsApp : +226 69 69 69 24
+> 👉 Écrivez « SITE » sur WhatsApp : +226 05 58 58 68
 
 **Titre :** Votre site, de A à Z · **Description :** Agence digitale à Banfora · **Bouton :** Envoyer un message WhatsApp
 

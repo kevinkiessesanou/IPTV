@@ -5,7 +5,7 @@
 ## Entreprise
 - NTIC Solution, agence digitale, Secteur 15, Quartier Tatana, Banfora (Burkina Faso). Slogan « L'Univers du Digital ».
 - Couleurs du logo uniquement : bleu roi #062EBA, orange #FD8401, blanc (+ noir d'encre pour le texte). Logo : `video/logo_ntic.jpg`.
-- Contact : WhatsApp +226 69 69 69 24 (seul canal d'appel à l'action), mot-clé « SITE ».
+- Contact : téléphone et WhatsApp **+226 05 58 58 68** (numéro unique depuis le 23/12/2026, remplace définitivement le 69 69 69 24 ; seul canal d'appel à l'action), mot-clé « SITE ».
 - Ne jamais inventer de chiffres, avis ou résultats (règles Meta).
 
 ## Techniques de montage à appliquer systématiquement

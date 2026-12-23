@@ -15,7 +15,7 @@ Andromeda est le système de Meta qui choisit quelle publicité montrer à qui. 
 
 ## 2. Réglages de la campagne
 
-- **Objectif :** Interactions → **Messages**, destination **WhatsApp** (+226 69 69 69 24, numéro à relier à la Page Facebook).
+- **Objectif :** Interactions → **Messages**, destination **WhatsApp** (+226 05 58 58 68, numéro à relier à la Page Facebook).
   *Variante si vous avez un formulaire sur nticsolution.org : objectif Prospects.*
 - **Budget :** au niveau de la campagne. Prévoyez au moins 7 jours sans modification pour laisser passer la phase d'apprentissage. Évitez de modifier le budget de plus de 20 % à la fois.
 - **Zone :** Banfora et un rayon de 40 km, plus Bobo-Dioulasso et Ouagadougou si vous intervenez à distance (le web, l'IA et le marketing se gèrent sans déplacement).
@@ -90,7 +90,7 @@ Andromeda est le système de Meta qui choisit quelle publicité montrer à qui. 
 > NTIC Solution est une équipe locale basée à Banfora, qui accompagne les entreprises, les institutions et les commerces dans leur transformation digitale. Des solutions performantes, abordables, et un vrai suivi humain.
 >
 > 📍 Secteur 15, Quartier Tatana, Banfora
-> 📱 WhatsApp : +226 69 69 69 24
+> 📱 WhatsApp : +226 05 58 58 68
 > 🌐 nticsolution.org
 
 **Titre :** Votre partenaire digital à Banfora
@@ -122,7 +122,7 @@ Andromeda est le système de Meta qui choisit quelle publicité montrer à qui. 
 > 📣 Marketing digital · 🎨 Création graphique · 🎓 Formations en informatique
 >
 > 👉 Parlons de votre projet !
-> 📱 WhatsApp +226 69 69 69 24 · 📞 +226 05 58 58 68
+> 📱 WhatsApp et téléphone : +226 05 58 58 68
 > ✉️ nticsolution.bf@gmail.com · 🌐 nticsolution.org
 > 📍 Secteur 15, Quartier Tatana, Banfora
 >
